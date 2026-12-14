@@ -9,9 +9,6 @@ A Spotify-inspired music streaming interface built using HTML and CSS.
 - Responsive design elements
 - Visual music player interface
 
-## Technologies Used
-- HTML5
-- CSS3
 
 ## Project Structure
 ```text
